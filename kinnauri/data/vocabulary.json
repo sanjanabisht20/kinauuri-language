@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "name": "Kinnauri Sample Verified Vocabulary",
+    "version": "0.1.0",
+    "is_prototype_dataset": true,
+    "language": "Kinnauri (Himachal Pradesh, India)",
+    "script": "Devanagari",
+    "note": "Small starter dataset compiled only from publicly documented Kinnauri lexical and linguistic sources. Kinnauri comprises multiple regional dialects (e.g., Lower Kinnauri, Upper Kinnauri, Pangi, Chitkuli) whose vocabulary and grammar vary; verify regional usage before production use."
+  },
+  "entries": [
+    {
+      "kinnauri": "डाल",
+      "transliteration": "daal",
+      "hindi": ["नमस्ते", "नमस्कार"],
+      "english": ["hello", "greetings"],
+      "part_of_speech": "interjection",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "General respectful greeting.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "होलासे",
+      "transliteration": "holaase",
+      "hindi": ["धन्यवाद", "शुक्रिया"],
+      "english": ["thank you", "thanks"],
+      "part_of_speech": "interjection",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Expression of gratitude.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "खम्बी योड",
+      "transliteration": "khambi yod",
+      "hindi": ["आप कैसे हैं"],
+      "english": ["how are you"],
+      "part_of_speech": "phrase",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Common greeting question.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "ग एसा तोक",
+      "transliteration": "ga esaa tohk",
+      "hindi": ["मैं ठीक हूँ"],
+      "english": ["i am fine"],
+      "part_of_speech": "phrase",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Common response to 'खम्बी योड'.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "माफी लान राईं",
+      "transliteration": "maafi laan raai",
+      "hindi": ["माफ करना", "क्षमा करें"],
+      "english": ["sorry", "excuse me"],
+      "part_of_speech": "phrase",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Polite apology phrase.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "हे छूकशे",
+      "transliteration": "aai chukshe",
+      "hindi": ["अलविदा", "फिर मिलेंगे"],
+      "english": ["goodbye"],
+      "part_of_speech": "phrase",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Parting greeting.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "इध",
+      "transliteration": "id",
+      "hindi": ["एक"],
+      "english": ["one"],
+      "part_of_speech": "numeral",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Cardinal number 1.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "निश",
+      "transliteration": "nish",
+      "hindi": ["दो"],
+      "english": ["two"],
+      "part_of_speech": "numeral",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Cardinal number 2.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "शुम",
+      "transliteration": "shum",
+      "hindi": ["तीन"],
+      "english": ["three"],
+      "part_of_speech": "numeral",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Cardinal number 3.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "प",
+      "transliteration": "pa",
+      "hindi": ["चार"],
+      "english": ["four"],
+      "part_of_speech": "numeral",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Cardinal number 4.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "ङा",
+      "transliteration": "nga",
+      "hindi": ["पाँच"],
+      "english": ["five"],
+      "part_of_speech": "numeral",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Cardinal number 5.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "ध्यारो",
+      "transliteration": "dhyaro",
+      "hindi": ["दिन"],
+      "english": ["day"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Daytime / day.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "लाये",
+      "transliteration": "laaye",
+      "hindi": ["दिन"],
+      "english": ["day"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Alternate lexical item for day.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "सोम",
+      "transliteration": "som",
+      "hindi": ["सुबह"],
+      "english": ["morning"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Time of day: morning.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "शुपा",
+      "transliteration": "shupa",
+      "hindi": ["शाम"],
+      "english": ["evening"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Time of day: evening.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "रातिंग",
+      "transliteration": "raating",
+      "hindi": ["रात"],
+      "english": ["night"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Time of day: night.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "तोरो",
+      "transliteration": "toro",
+      "hindi": ["आज"],
+      "english": ["today"],
+      "part_of_speech": "adverb",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Temporal adverb: today.",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "नाब",
+      "transliteration": "naab",
+      "hindi": ["कल"],
+      "english": ["tomorrow", "yesterday"],
+      "part_of_speech": "adverb",
+      "dialect": "Kinnauri (community digital lexicon)",
+      "notes": "Context-dependent temporal term (similar to Hindi 'कल').",
+      "source": "Bol Kinnauri (bolkinnauri.in)",
+      "verified": true
+    },
+    {
+      "kinnauri": "ग",
+      "transliteration": "ga",
+      "hindi": ["मैं"],
+      "english": ["i"],
+      "part_of_speech": "pronoun",
+      "dialect": "Kinnauri (linguistic grammar documentation)",
+      "notes": "First-person singular pronoun.",
+      "source": "Kinnauri linguistic grammar literature",
+      "verified": true
+    },
+    {
+      "kinnauri": "कि",
+      "transliteration": "ki",
+      "hindi": ["तुम", "तू"],
+      "english": ["you"],
+      "part_of_speech": "pronoun",
+      "dialect": "Kinnauri (linguistic grammar documentation)",
+      "notes": "Second-person singular pronoun.",
+      "source": "Kinnauri linguistic grammar literature",
+      "verified": true
+    },
+    {
+      "kinnauri": "किशाङ",
+      "transliteration": "kishan",
+      "hindi": ["हम दोनों"],
+      "english": ["we two"],
+      "part_of_speech": "pronoun",
+      "dialect": "Kinnauri (linguistic grammar documentation)",
+      "notes": "First-person dual pronoun (specifically two speakers).",
+      "source": "Brill / Kinnauri linguistic grammar literature",
+      "verified": true
+    },
+    {
+      "kinnauri": "ति",
+      "transliteration": "ti",
+      "hindi": ["पानी", "जल"],
+      "english": ["water"],
+      "part_of_speech": "noun",
+      "dialect": "Standard/Lower Kinnauri (linguistic documentation)",
+      "notes": "Mass noun documented in IDS/Kinnauri fieldwork.",
+      "source": "Anju Saxena / Brill Intercontinental Dictionary Series",
+      "verified": true
+    },
+    {
+      "kinnauri": "कीम्",
+      "transliteration": "kim",
+      "hindi": ["घर"],
+      "english": ["house", "home"],
+      "part_of_speech": "noun",
+      "dialect": "Standard/Lower Kinnauri (linguistic documentation)",
+      "notes": "Documented in IDS/Kinnauri fieldwork.",
+      "source": "Anju Saxena / Brill Intercontinental Dictionary Series",
+      "verified": true
+    },
+    {
+      "kinnauri": "आमा",
+      "transliteration": "ama",
+      "hindi": ["माँ", "माता"],
+      "english": ["mother"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (linguistic grammar documentation)",
+      "notes": "Kinship term for mother.",
+      "source": "Brill / Kinnauri linguistic documentation",
+      "verified": true
+    },
+    {
+      "kinnauri": "राङ",
+      "transliteration": "raang",
+      "hindi": ["घोड़ा"],
+      "english": ["horse"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (linguistic documentation)",
+      "notes": "Animal noun.",
+      "source": "A Grammatical Manual for the Kinnauri Language",
+      "verified": true
+    },
+    {
+      "kinnauri": "लाङ",
+      "transliteration": "laang",
+      "hindi": ["गाय"],
+      "english": ["cow"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (linguistic documentation)",
+      "notes": "Animal noun.",
+      "source": "A Grammatical Manual for the Kinnauri Language",
+      "verified": true
+    },
+    {
+      "kinnauri": "जोद",
+      "transliteration": "jod",
+      "hindi": ["गेहूँ"],
+      "english": ["wheat"],
+      "part_of_speech": "noun",
+      "dialect": "Kinnauri (linguistic documentation)",
+      "notes": "Grain/crop noun.",
+      "source": "A Grammatical Manual for the Kinnauri Language",
+      "verified": true
+    }
+  ]
+}

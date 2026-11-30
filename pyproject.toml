@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinnauri"
+version = "0.1.0"
+description = "A beginner-friendly Python library for Kinnauri language text processing, dictionary lookup, and prototype translation."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Kinnauri Project Contributors" }
+]
+keywords = ["kinnauri", "himachal-pradesh", "nlp", "devanagari", "dictionary", "translation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+kinnauri = "kinnauri.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kinnauri*"]
+
+[tool.setuptools.package-data]
+kinnauri = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
