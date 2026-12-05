@@ -28,6 +28,8 @@ htmlcov/
 .env
 .env.*
 extensions.json
+ms-python.*/
+donjayamanne.*/
 
 # IDE and OS files
 .vscode/
